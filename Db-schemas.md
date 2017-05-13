@@ -31,6 +31,14 @@ ssoId       string
 phoneNumber string
 
 
+## role
+id          int     pk
+role        string
+### seed
+{1, "Admin"}
+{2, "Regular user"}
+
+
 ## client
 id      int     pk
 name    string
