@@ -55,6 +55,8 @@ Tech stack:
 * Automated Deployment: Chef
 
 
+_NOTE: This project contains the API, the admin interface, and the client interface. Normally I would break this up into 3 separate projects, but since this project is forked breaking it apart seems like a bad idea._
+
 
 #### Possible addition
 * Add reactions to posts in discussion threads
