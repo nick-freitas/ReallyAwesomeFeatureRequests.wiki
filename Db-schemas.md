@@ -29,6 +29,7 @@
 * id          int     pk
 * ssoId       string
 * phoneNumber string
+* email       string
 
 
 ## role
