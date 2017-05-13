@@ -64,4 +64,7 @@ _NOTE: This project contains the API, the admin interface, and the client interf
     * will require recording an email for the client
 * Add stages to requests
     * e.g. Open -> Assigned (w/ associated user) -> Submitted to client for approval -> Complete
+* Client interface to allow clients to be part of process
+    * Client can post in discussion threads
+
     
