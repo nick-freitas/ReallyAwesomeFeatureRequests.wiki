@@ -1,3 +1,5 @@
+Any changes from the recommended tech stack is done due to familiarity to the option option below, and time constraint.
+
 Tech stack:
 * OS: Ubuntu
 * Server Side Scripting: TypeScript 2.3; Node 7.10
