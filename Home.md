@@ -1,13 +1,7 @@
-[Original Readme](https://github.com/nick-freitas/ReallyAwesomeFeatureRequests/wiki/Original-ReadMe)
+Welcome to the Really Awesome Feature Requests's really awesome wiki. [Click here](https://github.com/nick-freitas/ReallyAwesomeFeatureRequests/wiki/Original-ReadMe) to see the original Readme for the original [IWS/EngineeringMidLevel](https://github.com/IntuitiveWebSolutions/EngineeringMidLevel) project. The requirements from the original Readme have been rewritten [here](https://github.com/nick-freitas/ReallyAwesomeFeatureRequests/wiki/Requirements).
 
+[Check out the tech stack](https://github.com/nick-freitas/ReallyAwesomeFeatureRequests/wiki/Tech-Stack)
 
-#### Possible addition
-* Add reactions to posts in discussion threads
-* Send email to client from request view
-    * will require recording an email for the client
-* Add stages to requests
-    * e.g. Open -> Assigned (w/ associated user) -> Submitted to client for approval -> Complete
-* Client interface to allow clients to be part of process
-    * Client can post in discussion threads
+Deployment guide coming soon...
 
-    
+How to build guide coming soon...
