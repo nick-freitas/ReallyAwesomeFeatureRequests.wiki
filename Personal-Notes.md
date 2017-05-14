@@ -7,6 +7,9 @@ _NOTES FOR MYSELF FOR WHEN I FORGET SOMETHING LATER ON_
 * docker run --name rafr-container --link mysql-container:mysql nickfrei/rafr [start rafr with mysql]
 * docker inspect -f '{{.Name}} - {{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' $(docker ps -aq)  [grab ips of all containers]
 
+----------
+
+
 
 * Why is this one repo again?
 Project is forked from an existing repo so breaking it into 3 seperate would probably not end well?
