@@ -1,0 +1,31 @@
+## API
+
+* SSH into rafr api ec2 instance
+* if not installed, install npm and mariadb client core
+```
+sudo apt install npm
+sudo apt install  mariadb-client-core-10.0
+```
+* Replace env vars with proper values and run
+```
+set RAFR_DB_HOST=<DB_HOST>
+set RAFR_DB_NAME=<DB_NAME>
+set RAFR_DB_PASSWORD=<PASS>
+set RAFR_DB_PORT=<PORT>
+set RAFR_DB_USERNAME=<ROOT>
+
+mkdir ReallyAwesomeFeatureRequests
+cd ./ReallyAwesomeFeatureRequests
+
+git init
+git remote add -f origin https://github.com/nick-freitas/ReallyAwesomeFeatureRequests.git
+git config core.sparseCheckout true
+echo "API" >> .git/info/sparse-checkout
+git pull origin master
+
+cd ./API
+
+mysql -u <username> -p<password> -h <rdsendpoint> < ./models/schema.sql
+
+npm install
+```
