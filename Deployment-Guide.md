@@ -8,11 +8,11 @@ sudo apt install  mariadb-client-core-10.0
 ```
 * Replace env vars with proper values and run
 ```
-set RAFR_DB_HOST=<DB_HOST>
-set RAFR_DB_NAME=<DB_NAME>
-set RAFR_DB_PASSWORD=<PASS>
-set RAFR_DB_PORT=<PORT>
-set RAFR_DB_USERNAME=<ROOT>
+export RAFR_DB_HOST=<DB_HOST>
+export RAFR_DB_NAME=<DB_NAME>
+export RAFR_DB_PASSWORD=<PASS>
+export RAFR_DB_PORT=<PORT>
+export RAFR_DB_USERNAME=<ROOT>
 
 alias node=nodejs
 
