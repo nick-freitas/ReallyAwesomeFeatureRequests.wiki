@@ -32,5 +32,10 @@ cd ./API
 mysql -u <username> -p<password> -h <rdsendpoint> < ./models/schema.sql
 
 npm install
+
 npm run generate-models
+
+npm test
+
+npm start
 ```
