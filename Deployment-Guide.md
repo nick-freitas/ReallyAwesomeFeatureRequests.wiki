@@ -14,6 +14,10 @@ set RAFR_DB_PASSWORD=<PASS>
 set RAFR_DB_PORT=<PORT>
 set RAFR_DB_USERNAME=<ROOT>
 
+alias node=nodejs
+
+vim package.json (modify node -> nodejs)
+
 mkdir ReallyAwesomeFeatureRequests
 cd ./ReallyAwesomeFeatureRequests
 
@@ -28,4 +32,5 @@ cd ./API
 mysql -u <username> -p<password> -h <rdsendpoint> < ./models/schema.sql
 
 npm install
+npm run generate-models
 ```
