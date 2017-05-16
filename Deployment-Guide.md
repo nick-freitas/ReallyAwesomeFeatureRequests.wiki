@@ -14,10 +14,6 @@ export RAFR_DB_PASSWORD=<PASS>
 export RAFR_DB_PORT=<PORT>
 export RAFR_DB_USERNAME=<ROOT>
 
-alias node=nodejs
-
-vim package.json (modify node -> nodejs)
-
 mkdir ReallyAwesomeFeatureRequests
 cd ./ReallyAwesomeFeatureRequests
 
@@ -33,9 +29,7 @@ mysql -u <username> -p<password> -h <rdsendpoint> < ./models/schema.sql
 
 npm install
 
-npm run generate-models
+npm run generate-models-prod
 
-npm test
-
-npm start
+npm run start-prod
 ```
