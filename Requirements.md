@@ -15,20 +15,21 @@ A web application that allows the user to create a request for a feature. A feat
 
 #### Feature properties
 Features contain the following properties:
-    * title: short string
-    * description: long string
-    * client: a reference to a client
-    * clientPriority: an int (1...n) where n is the number of requests a client has pending. priorities are unique to that request. if priority is already set, then the new request takes the priority and requests are shifted down according (think priority queue)
-    * targetDate: timestamp
-    * ticketURL: string; href to a ticket
-    * productArea: a reference to a product area
-    ---- Additional ----
-    * createdBy: reference to user
-    * status: the status of a feature (requested, completed)
+* title: short string
+* description: long string
+* client: a reference to a client
+* clientPriority: an int (1...n) where n is the number of requests a client has pending. priorities are unique to that request. if priority is already set, then the new request takes the priority and requests are shifted down according (think priority queue)
+* targetDate: timestamp
+* ticketURL: string; href to a ticket
+* productArea: a reference to a product area
+
+---- Additional ----
+* createdBy: reference to user
+* status: the status of a feature (requested, completed)
 
   
 #### Interfaces
-We need 2 interfaces for RAFR: The application inteface for regular user use, and the admin interface to update clients and product areas
+We need 2 interfaces for RAFR: The application interface for regular user use, and the admin interface to update clients and product areas
 
 * Application interface
     * Create feature requests
