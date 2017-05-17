@@ -1,3 +1,10 @@
-* Authentication
-  * Need to design a solution that allows certain actions to only admin
-  * Use jwt for authenticating api requests
+## Api
+
+* Finish integration test
+* Expect Authorization header in requests
+* Add user to database when they sign up
+* Add user id to createdBy in Client and Product Area
+
+## Admin
+
+* Send jwt with requests
