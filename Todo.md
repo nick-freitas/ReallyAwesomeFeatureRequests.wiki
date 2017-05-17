@@ -14,5 +14,6 @@
 * Almost everything
 
 
-_Tomorrow_
+## Tomorrow
 * Fix fk constraints (on delete/update issues)
+* Figure out why there are 2 api dirs in github when local fs has 1
