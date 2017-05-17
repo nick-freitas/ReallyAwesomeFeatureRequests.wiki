@@ -8,3 +8,11 @@
 ## Admin
 
 * Send jwt with requests
+
+## Application
+
+* Almost everything
+
+
+_Tomorrow_
+* Fix fk constraints (on delete/update issues)
