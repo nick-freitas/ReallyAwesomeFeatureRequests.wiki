@@ -10,5 +10,7 @@ How to build guide coming soon...
 
 ## Progress
 [Check out the admin interface](http://rafr-admin.s3-website-us-east-1.amazonaws.com/)
+
 [Main application](http://rafr-feature.s3-website-us-east-1.amazonaws.com/)
+
 I will be deploying changes to AWS throughout this process. The [todo](https://github.com/nick-freitas/ReallyAwesomeFeatureRequests/wiki/Todo) page will have whats left to be done for the project.
