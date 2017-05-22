@@ -9,7 +9,7 @@ How to build guide coming soon...
 
 
 ## Progress
-[Check out the admin interface](http://rafr-admin.s3-website-us-east-1.amazonaws.com/)
+[Admin interface](http://rafr-admin.s3-website-us-east-1.amazonaws.com/)
 
 [Main application](http://rafr-feature.s3-website-us-east-1.amazonaws.com/)
 
