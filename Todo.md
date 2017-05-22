@@ -19,6 +19,7 @@
 * Thread > Add breadcrumb to go back to feature requests
 * Thread > Only show edit for user's posts not every post
 * Thread > Add subscribe functionality
+* Thread > Add destroy functionality
 
 ## Database
 * Change the feature titles to something that doesn't have duplicate names
