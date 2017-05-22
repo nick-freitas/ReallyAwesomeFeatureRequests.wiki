@@ -15,6 +15,7 @@
 * Feature Request List > Add Client and client priority to result cards
 * Feature Request List > Add status to the result cards
 * Feature Request > Cancel doesn't revert card back
+* Create Feature Request > Add remaining properties
 * Thread > Add breadcrumb to go back to feature requests
 * Thread > Only show edit for user's posts not every post
 * Thread > Add subscribe functionality
