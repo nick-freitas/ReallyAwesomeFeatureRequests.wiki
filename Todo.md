@@ -1,19 +1,23 @@
 ## Api
-
 * Finish integration test
 * Expect Authorization header in requests
 * Add user to database when they sign up
 * Add user id to createdBy in Client and Product Area
 
 ## Admin
-
-* Send jwt with requests
+* General > Send jwt with requests
 
 ## Application
+* General > Send jwt with requests
+* Feature Request List > Add paging
+* Feature Request List > Add sorting
+* Feature Request List > Add filtering
+* Feature Request List > Add Client and client priority to result cards
+* Feature Request List > Add status to the result cards
+* Feature Request > Cancel doesn't revert card back
+* Thread > Add breadcrumb to go back to feature requests
+* Thread > Only show edit for user's posts not every post
+* Thread > Add subscribe functionality
 
-* Almost everything
-
-
-## Tomorrow
-* Fix fk constraints (on delete/update issues)
-* Figure out why there are 2 api dirs in github when local fs has 1
+## Database
+* Change the feature titles to something that doesn't have duplicate names
